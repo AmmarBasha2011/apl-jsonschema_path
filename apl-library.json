@@ -1,0 +1,20 @@
+{
+  "name": "jsonschema_path",
+  "package": "jsonschema-path",
+  "version": "1.0.0",
+  "title": "مكتبة jsonschema_path للغة APL",
+  "description": "مكتبة jsonschema_path للغة APL. كلمات عربية للغة APL تلف حزمة jsonschema_path.",
+  "entry": "jsonschema_path_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jsonschema-path"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jsonschema_path"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jsonschema_path"
+}
