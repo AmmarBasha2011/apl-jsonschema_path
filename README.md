@@ -1,3 +1,5 @@
+Last updated: 2026-12-10
+
 # مكتبة jsonschema_path للغة APL
 
 مكتبة jsonschema_path للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `jsonschema_path`.
